@@ -9,7 +9,7 @@
 
 # Free, hardened container images and signed Helm charts.
 
-### 0-CVE container images and signed Helm charts. Built from source, cosign-signed, pinned by digest. Free and independent.
+### CVE-gated container images and signed Helm charts. Built from source, cosign-signed, pinned by digest. Free and independent.
 
 [![Images](https://img.shields.io/endpoint?url=https://quench-works.com/api/v1/badge/images.json)](https://quench-works.com/images)
 [![Charts](https://img.shields.io/endpoint?url=https://quench-works.com/api/v1/badge/charts.json)](https://quench-works.com/charts)
@@ -23,7 +23,7 @@
 [**Website**](https://quench-works.com) · [**Charts**](https://quench-works.com/charts) · [**Images**](https://quench-works.com/images) · [**Roadmap**](https://quench-works.com/roadmap) · [**Docs**](https://quench-works.com/docs) · [**ArtifactHub**](https://artifacthub.io/packages/search?org=quenchworks)
 
 <p align="center">
-  <a href="https://quench-works.com"><img src="https://raw.githubusercontent.com/quenchworks/.github/main/profile/assets/demo.gif" alt="QuenchWorks in a terminal: run a 0-CVE image, verify it with cosign, deploy the Helm chart, and watch the pod reach Running." width="760"></a>
+  <a href="https://quench-works.com"><img src="https://raw.githubusercontent.com/quenchworks/.github/main/profile/assets/demo.gif" alt="QuenchWorks in a terminal: run a hardened image, verify it with cosign, deploy the Helm chart, and watch the pod reach Running." width="760"></a>
 </p>
 
 </div>
@@ -34,7 +34,7 @@
 
 A lot of platforms were built on free, hardened images from the Bitnami catalog. Those images moved behind a paywall and into a legacy registry, on a clock. The job they did didn't go away: you still need a database, a cache, a queue, a gateway, that boots, runs nonroot, and doesn't drag a pile of CVEs into your cluster.
 
-Rebuilding all of that yourself is real work, and keeping it at zero CVEs is work that never stops.
+Rebuilding all of that yourself is real work, and keeping up with new CVEs is work that never stops.
 
 ## QuenchWorks rebuilds it, in the open, for free.
 
@@ -89,7 +89,7 @@ Browse all of it, with versions, digests, and provenance, at [quench-works.com](
 
 | Repo | What it is |
 |------|------------|
-| [**images**](https://github.com/quenchworks/images) | The image factory: melange + apko builds, the 0-CVE gate, cosign signing, GHCR publish. |
+| [**images**](https://github.com/quenchworks/images) | The image factory: melange + apko builds, the CVE gate, cosign signing, GHCR publish. |
 | [**charts**](https://github.com/quenchworks/charts) | Clean-room Helm charts, each pinned to a signed image digest and published as an OCI artifact. |
 | [**common**](https://github.com/quenchworks/common) | `quench-common`, the shared library chart: the hardened security baseline and the digest-only image resolver. |
 | [**website**](https://github.com/quenchworks/website) | The catalog site, generated straight from the images and charts repos. |
